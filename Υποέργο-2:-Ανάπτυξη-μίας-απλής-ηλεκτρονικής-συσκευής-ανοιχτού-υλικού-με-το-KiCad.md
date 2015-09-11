@@ -10,10 +10,6 @@ Schematic and layout of a USB to UART converter printed circuit board. Material 
 * Open hardware.
 
 ---
-### Block diagram
-https://gitlab.com/assets/logo-ca207549507c811d027110077cf86e90.svg
-
----
 
 ### File list
 
