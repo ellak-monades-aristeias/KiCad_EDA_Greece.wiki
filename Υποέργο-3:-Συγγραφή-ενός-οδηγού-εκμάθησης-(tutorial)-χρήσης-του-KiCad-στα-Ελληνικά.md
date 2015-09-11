@@ -1,1 +1,1 @@
-[https://gitlab.com/logikonlabs/usb-to-uart-converter/raw/master/images/blockdiagram.png](https://gitlab.com/logikonlabs/usb-to-uart-converter/raw/master/images/blockdiagram.png)
+Περιεχόμενο TBD.
