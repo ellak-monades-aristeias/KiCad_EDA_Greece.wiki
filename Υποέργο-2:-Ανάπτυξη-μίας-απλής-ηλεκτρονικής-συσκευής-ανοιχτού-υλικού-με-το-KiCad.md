@@ -1,7 +1,3 @@
-## USB2UART: open hardware USB to UART converter
-
----
-
 Schematic and layout of a USB to UART converter printed circuit board. Material for a tutorial on KiCAD.
 
 ### USB2UART is a USB to basic 3.3V UART converter with the following features:
@@ -40,15 +36,3 @@ Schematic and layout of a USB to UART converter printed circuit board. Material 
 * **mfg/usb2uart.drl:** Excellon CNC drilling file
 * **mfg/usb2uart-all.pos:** SMD component placement for pick-n-place machines
 * **mfg/gerber/:** Gerber files
-
----
-
-### Copyright and License
-
-**© 2014 Logikon Labs.**
-
-**All design and manufacturing files are available under the [Creative Commons Attribution-ShareAlike 4.0 International License](http://creativecommons.org/licenses/by-sa/4.0/).**
-
-**To view a copy of this license, visit http://creativecommons.org/licenses/by-sa/4.0/.**
-
-[![cclogo](https://gitlab.com/logikonlabs/usb-to-uart-converter/raw/master/images/by-sa.png)](http://creativecommons.org/licenses/by-sa/4.0/)
