@@ -108,7 +108,7 @@
 | SMD	|	SMD, Surface Mounted Device	|
 | Via	|	Via	|
 
-Πηγές:
+Πηγές μετάφρασης:
 * http://iate.europa.eu/
 * https://translate.google.com/
 * http://www.gnome.gr/glossary/
