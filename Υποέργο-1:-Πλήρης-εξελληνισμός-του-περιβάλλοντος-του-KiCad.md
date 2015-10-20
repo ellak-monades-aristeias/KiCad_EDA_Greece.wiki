@@ -2,6 +2,8 @@
 
 Αυτό γίνεται μεταφράζοντας τα κατάλληλα αρχεία .po, με βάση την τελευταία έκδοση του εκτελέσιμου κώδικα. Συγκεκριμένα, η μετάφραση στα Ελληνικά γίνεται από το Ελληνικό αρχείο .po του [KiCad bazaar commit revno: 866](https://code.launchpad.net/~kicad-developers/kicad/doc) το οποίο ανανεώθηκε με το τα sources από το [KiCad GitHub commit 2e4136720dbe98facf8888f714fa4418228af49b](https://github.com/KiCad/kicad-source-mirror/commit/2e4136720dbe98facf8888f714fa4418228af49b).
 
+Για τη μετάφραση έχει χρησιμοποιηθεί το παρακάτω λεξικό όρων.
+
 | Ελληνικός όρος	|	Αγγλικός όρος	|
 |-------------------|-------------------|
 | 3Δ προβολή	|	3d viewer	|
@@ -105,3 +107,14 @@
 | PTH	|	PTH, Plated Through Hole  |
 | SMD	|	SMD, Surface Mounted Device	|
 | Via	|	Via	|
+
+Πηγές:
+http://iate.europa.eu/
+https://translate.google.com/
+http://www.gnome.gr/glossary/
+"Σύντομος οδηγός χρήσης του σχεδιαστικού προγράμματος Orcad - ΤΕΙ Πειραιά Τμήμα Ηλεκτρονικής
+", http://auto.teipir.gr/sites/default/files/orcad_2.pdf
+"Πλακέτες τυπωμένων κυκλωμάτων - ΤΕΙ Πειραιά Τμήμα Ηλεκτρονικής", http://www.electronics.teipir.gr/personalpages/papageorgas/download/2/shmeiwseis/pcb_fuse_translation_3.pdf
+"EAGLE: Βιβλίο καθηγητή", http://reader.ekt.gr/bookReader/show/index.php?lib=EDULLL&item=1433&bitstream=1433_01#page/1/mode/2up
+"Dictionary of Standard Modern Greek", http://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/
+"Εργαστηριακές σημειώσεις - ΤΕI Λαμίας - Σχολή τεχνολογικών εφαρμογών τμήμα ηλεκτρονικής", www.eln.teilam.gr/sites/default/files/%20CAD.DOC
