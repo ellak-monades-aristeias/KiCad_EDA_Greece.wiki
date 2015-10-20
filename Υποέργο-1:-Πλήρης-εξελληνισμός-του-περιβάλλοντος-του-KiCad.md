@@ -112,8 +112,7 @@
 * http://iate.europa.eu/
 * https://translate.google.com/
 * http://www.gnome.gr/glossary/
-* "Σύντομος οδηγός χρήσης του σχεδιαστικού προγράμματος Orcad - ΤΕΙ Πειραιά Τμήμα Ηλεκτρονικής
-* ", http://auto.teipir.gr/sites/default/files/orcad_2.pdf
+* "Σύντομος οδηγός χρήσης του σχεδιαστικού προγράμματος Orcad - ΤΕΙ Πειραιά Τμήμα Ηλεκτρονικής", http://auto.teipir.gr/sites/default/files/orcad_2.pdf
 * "Πλακέτες τυπωμένων κυκλωμάτων - ΤΕΙ Πειραιά Τμήμα Ηλεκτρονικής", http://www.electronics.teipir.gr/personalpages/papageorgas/download/2/shmeiwseis/pcb_fuse_translation_3.pdf
 * "EAGLE: Βιβλίο καθηγητή", http://reader.ekt.gr/bookReader/show/index.php?lib=EDULLL&item=1433&bitstream=1433_01#page/1/mode/2up
 * "Dictionary of Standard Modern Greek", http://www.greek-language.gr/greekLang/modern_greek/tools/lexica/triantafyllides/
