@@ -59,7 +59,7 @@
 | λίστα υλικών	|	bill of materials	|
 | λοξότμηση	|	chamfer	|
 | μάσκα συγκόλλησης	|	solder mask	|
-| μέρη	|	unit	|
+| μέρος	|	unit	|
 | μεταξοτυπία	|	silk screen	|
 | μετατόπιση | σπρώξιμο	|	push | shove	|
 | μετατόπιση,θέση	|	offset	|
