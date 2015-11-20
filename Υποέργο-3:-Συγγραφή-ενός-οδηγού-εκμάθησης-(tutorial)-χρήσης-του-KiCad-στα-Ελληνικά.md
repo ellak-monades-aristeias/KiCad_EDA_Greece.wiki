@@ -2,4 +2,4 @@
 
 Το tutorial έχει και εικόνες από την ελληνική έκδοση του KiCad, όπως αυτή αναπτύχθηκε στο [υποέργο 1](https://github.com/ellak-monades-aristeias/KiCad_EDA_Greece/wiki/%CE%A5%CF%80%CE%BF%CE%AD%CF%81%CE%B3%CE%BF-1:-%CE%A0%CE%BB%CE%AE%CF%81%CE%B7%CF%82-%CE%B5%CE%BE%CE%B5%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CF%83%CE%BC%CF%8C%CF%82-%CF%84%CE%BF%CF%85-%CF%80%CE%B5%CF%81%CE%B9%CE%B2%CE%AC%CE%BB%CE%BB%CE%BF%CE%BD%CF%84%CE%BF%CF%82-%CF%84%CE%BF%CF%85-KiCad).
 
-Το tutorial βρίσκετα στον φάκελο [Greek tutorial for KiCad 4.0.0](https://github.com/ellak-monades-aristeias/KiCad_EDA_Greece/tree/master/work/tutorial/tutorial_published).
+Το tutorial βρίσκετα στον φάκελο [Greek tutorial for KiCad 4.0.0](https://github.com/ellak-monades-aristeias/KiCad_EDA_Greece/tree/master/work/tutorial/tutorial_published) (κατεβάστε την πιο πρόσφατη έκδοση).
