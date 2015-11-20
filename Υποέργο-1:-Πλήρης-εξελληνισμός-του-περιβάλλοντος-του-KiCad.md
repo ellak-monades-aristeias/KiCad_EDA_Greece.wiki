@@ -1,10 +1,8 @@
 Αυτό το έργο έχει ως στόχο να μεταφραστεί πλήρως στα Ελληνικά το περιβάλλον του λογισμικού [Kicad](http://kicad-pcb.org/).
 
-Αυτό γίνεται μεταφράζοντας τα κατάλληλα αρχεία .po, με βάση την τελευταία έκδοση του εκτελέσιμου κώδικα. 
+Η μετάφραση του περιβάλοντος του Kicad στα ελληνικά βρίσκεται στο αρχείο (Greek .po for KiCad)[https://github.com/ellak-monades-aristeias/KiCad_EDA_Greece/blob/master/work/translation/kicad.po].
 
-Συγκεκριμένα, η μετάφραση στα Ελληνικά ξεκίνησε με το Ελληνικό αρχείο .po του [KiCad bazaar commit revno: 866](https://code.launchpad.net/~kicad-developers/kicad/doc) το οποίο ανανεώθηκε με το τα sources από το [KiCad GitHub commit 2e4136720dbe98facf8888f714fa4418228af49b](https://github.com/KiCad/kicad-source-mirror/commit/2e4136720dbe98facf8888f714fa4418228af49b).
-
-Αφού μεταφράστηκε πλήρως, το Ελληνικό αρχείο .po ανανεώνεται τακτικά με νέες μεταφράσεις (από τα sources του KiCad) και με διορθώσεις. 
+Το αρχείο αυτό ανανεώνεται τακτικά με νέες μεταφράσεις (από τα sources του KiCad) και με διορθώσεις. 
 
 Για τη μετάφραση έχει χρησιμοποιηθεί το παρακάτω λεξικό όρων.
 
