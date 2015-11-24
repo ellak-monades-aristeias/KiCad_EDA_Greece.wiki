@@ -1,6 +1,6 @@
 Αυτό το έργο έχει ως στόχο να μεταφραστεί πλήρως στα Ελληνικά το περιβάλλον του λογισμικού [Kicad](http://kicad-pcb.org/).
 
-Η μετάφραση του περιβάλοντος του Kicad στα ελληνικά βρίσκεται στο αρχείο (Greek .po for KiCad)[https://github.com/ellak-monades-aristeias/KiCad_EDA_Greece/blob/master/work/translation/kicad.po].
+Τα αρχεία της μετάφρασης του περιβάλοντος του Kicad στα ελληνικά βρίσκονται στον φάκελο [https://github.com/ellak-monades-aristeias/KiCad_EDA_Greece/tree/master/work/translation].
 
 Το αρχείο αυτό ανανεώνεται τακτικά με νέες μεταφράσεις (από τα sources του KiCad) και με διορθώσεις. 
 
