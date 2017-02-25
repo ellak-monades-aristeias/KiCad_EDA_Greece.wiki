@@ -87,6 +87,7 @@
 | ρύθμιση	|	setting / configuration	|
 | σημάδι	|	marker	|
 | σκιαγράφηση	|	hatch	|
+| στάση	|	posture	|
 | στέλεχος	|	stub	|
 | στοίβα έδρας	|	padstack	|
 | σύγκρουση, ασυμβατότητα	|	conflict	|
