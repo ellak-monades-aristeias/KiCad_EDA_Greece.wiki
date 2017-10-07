@@ -24,6 +24,7 @@
 | απόδοση	|	render	|
 | απόκλιση	|	skew	|
 | αποτύπωμα	|	footprint	|
+| αρχή	|	origin	|
 | γομα	|	eraser	|
 | γραμμή γραφικών	|	graphic line	|
 | διάκενο	|	clearance	|
