@@ -113,6 +113,7 @@
 | ψευδώνυμο	|	nickname	|
 | excellon	|	excellon	|
 | gerber	|	gerber	|
+| gerber job	|	έργο gerber	|
 | NPTH	|	NPTH, Non Plated Through Hole	|
 | PTH	|	PTH, Plated Through Hole  |
 | SMD	|	SMD, Surface Mounted Device	|
