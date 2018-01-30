@@ -38,7 +38,7 @@
 | έδρα	|	pad	|
 | ΕΗΚ, Έλεγχος Ηλεκτρικών Κανόνων	|	ERC, Electronics Rules Check	|
 | ΕΚΣ, Έλεγχος Κανόνων Σχεδίασης	|	DRC, Design Rules Check	|
-| εξάρτημα	|	component	|
+| εξάρτημα	|	component, component symbol	|
 | έξοδος	|	output	|
 | επάνω πλευρά	|	top side	|
 | επεξεργαστής σχεδίασης σελίδας	|	page layout editor	|
