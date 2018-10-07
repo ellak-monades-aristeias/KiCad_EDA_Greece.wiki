@@ -90,6 +90,7 @@
 | σημάδι	|	marker	|
 | σκιαγράφηση	|	hatch	|
 | στάση	|	posture	|
+| σταυρός	|	crosshairs	|
 | στέλεχος	|	stub	|
 | στοίβα έδρας	|	padstack	|
 | σύγκρουση, ασυμβατότητα	|	conflict	|
