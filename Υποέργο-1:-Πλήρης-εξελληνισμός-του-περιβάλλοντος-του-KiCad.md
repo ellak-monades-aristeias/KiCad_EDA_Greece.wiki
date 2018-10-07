@@ -52,6 +52,7 @@
 | θαμμένο via	|	buried via	|
 | θύρα	|	port	|
 | θύρα ισχύος	|	power port	|
+| καθαρή περιοχή	|	keepout	|
 | κατάλογος βιβλιοθήκης | library table |
 | κατοπτρισμός, καθρέφτισμα	|	mirror	|
 | κάτω πλευρά	|	bottom side	|
