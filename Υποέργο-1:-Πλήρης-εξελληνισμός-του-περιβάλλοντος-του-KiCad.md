@@ -81,6 +81,7 @@
 | περίγραμμα πλακέτας	|	board outline	|
 | πίνακας	|	matrix	|
 | πίσω όψη	|	back view	|
+| πλέγμα	|	grid	|
 | πλαίσιο	|	box (για ui)	|
 | πλοηγός	|	navigator	|
 | πρόγραμμα προβολής pdf	|	pdf viewer	|
