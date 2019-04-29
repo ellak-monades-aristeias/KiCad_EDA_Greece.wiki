@@ -58,6 +58,7 @@
 | κάτω πλευρά	|	bottom side	|
 | κενό	|	gap	|
 | κοίλες γωνίες	|	fillet	|
+| κόμβος	|	junction	|
 | κώδικας g	|	g code	|
 | λειτουργία γεμίσματος	|	filled mode	|
 | λειτουργία περιγράμματος	|	sketch mode	|
