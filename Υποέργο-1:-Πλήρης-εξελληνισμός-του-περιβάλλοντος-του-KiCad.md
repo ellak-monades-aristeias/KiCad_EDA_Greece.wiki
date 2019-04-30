@@ -84,6 +84,7 @@
 | πίσω όψη	|	back view	|
 | πλέγμα	|	grid	|
 | πλαίσιο	|	box (για ui)	|
+| πλακίδιο	|	die	|
 | πλοηγός	|	navigator	|
 | πρόγραμμα προβολής pdf	|	pdf viewer	|
 | προκαθορισμένο	|	default	|
