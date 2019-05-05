@@ -94,6 +94,7 @@
 | ρύθμιση	|	setting / configuration	|
 | σημάδι	|	marker	|
 | σκιαγράφηση	|	hatch	|
+| σταθεροποιητής	|	regulator	|
 | στάση	|	posture	|
 | σταυρός	|	crosshairs	|
 | στέλεχος	|	stub	|
