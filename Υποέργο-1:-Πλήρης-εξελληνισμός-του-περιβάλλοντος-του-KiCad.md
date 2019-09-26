@@ -99,6 +99,7 @@
 | σταυρός	|	crosshairs	|
 | στέλεχος	|	stub	|
 | στοίβα έδρας	|	padstack	|
+| στοίβαξη	|	stackup	|
 | σύγκρουση, ασυμβατότητα	|	conflict	|
 | συντόμευση	|	hotkey	|
 | συνώνυμο	|	alias	|
