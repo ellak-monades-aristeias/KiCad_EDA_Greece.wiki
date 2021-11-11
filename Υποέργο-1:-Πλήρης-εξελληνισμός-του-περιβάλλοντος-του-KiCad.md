@@ -6,7 +6,7 @@
 
 Για τη μετάφραση έχει χρησιμοποιηθεί το παρακάτω λεξικό όρων.
 
-Το παρακάτω λεξικό όρων έχει μεταφερθεί στην επίσημη σελίδα [KiCad EDA/KiCad EDA — Greek @ Hosted Weblate](https://hosted.weblate.org/browse/kicad/glossary/el/?q=)
+Το παρακάτω λεξικό όρων έχει μεταφερθεί στην επίσημη σελίδα [KiCad EDA/KiCad EDA — Greek @ Hosted Weblate](https://hosted.weblate.org/browse/kicad/glossary/el/?q=) και εδώ διατηρήται απλά για λόγους ιστορικότητας.
 
 ### Λεξικό Τεχνικών Όρων Ηλεκτρονικού Σχεδιασμού Πλακέτας (PCB)
 
